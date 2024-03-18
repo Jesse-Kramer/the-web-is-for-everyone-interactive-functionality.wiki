@@ -1,4 +1,6 @@
 ## Navigatie
+1. [Week 1](https://github.com/Jesse-Kramer/the-web-is-for-everyone-interactive-functionality/wiki/1.-Week-1)
+2. 
 
 ## DoD's
 - [ ] Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)  
