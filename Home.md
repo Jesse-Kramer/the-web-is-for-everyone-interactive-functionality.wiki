@@ -13,3 +13,8 @@
 
 ## Live link
 [Bekijk hier de website](https://the-web-is-for-everyone-interactive.onrender.com/)
+
+## TO DO:
+- Readme afmaken
+- Checkpoints invullen
+- Laatste fixes
