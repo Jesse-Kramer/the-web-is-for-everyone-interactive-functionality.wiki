@@ -12,3 +12,4 @@
 - [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast  
 
 ## Live link
+[Bekijk hier de website](https://the-web-is-for-everyone-interactive.onrender.com/)
