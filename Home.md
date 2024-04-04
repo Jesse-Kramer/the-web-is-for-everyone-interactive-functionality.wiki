@@ -9,12 +9,10 @@
 - [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki  
 - [x] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS  
 - [x] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki  
-- [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast  
+- [x] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast  
 
 ## Live link
 [Bekijk hier de website](https://the-web-is-for-everyone-interactive.onrender.com/)
 
 ## TO DO:
-- Readme afmaken
 - Checkpoints invullen
-- Laatste fixes
